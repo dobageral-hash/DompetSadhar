@@ -8,6 +8,8 @@ class DataSampah extends Model
 {
     protected $table = 'data_sampah';
     protected $primaryKey = 'id_sampah';
+    public $incrementing = false;
+    protected $keyType = 'string';
     public $timestamps = false;
     
     protected $fillable = [

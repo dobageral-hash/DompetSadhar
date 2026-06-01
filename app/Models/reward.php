@@ -8,6 +8,8 @@ class Reward extends Model
 {
     protected $table = 'reward';
     protected $primaryKey = 'id_reward';
+    public $incrementing = false;
+    protected $keyType = 'string';
     public $timestamps = false;
     
     protected $fillable = [
